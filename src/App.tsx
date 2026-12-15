@@ -66,6 +66,7 @@ export function App() {
     if (typeof window !== 'undefined') {
       const urlParams = new URLSearchParams(window.location.search);
       if (urlParams.get('share') === '1') return 'result';
+      if (urlParams.get('tab') === 'explore') return 'explore';
     }
     return 'home';
   });
@@ -576,15 +577,23 @@ export function App() {
 
           <div className="pt-4 border-t border-slate-800/80 flex flex-col sm:flex-row items-center justify-between gap-2 text-slate-400 text-[10px]">
             <span>© 2026 내일찾기 (CareerPath Finder) V5. All Rights Reserved.</span>
-            <button
-              type="button"
-              onClick={() => setIsAdminAnalyticsOpen(true)}
-              className="inline-flex items-center gap-1 text-slate-400 hover:text-slate-200 transition-colors cursor-pointer p-1 rounded-md"
-              title="관리자 전용 활동 통계 리포트 이메일 받기"
-            >
-              <BarChart3 className="w-3 h-3 text-slate-400" />
-              <span>[관리자용 활동 통계 이메일 받기]</span>
-            </button>
+            <div className="flex items-center gap-3">
+              <a
+                href="/privacy"
+                className="text-slate-300 hover:text-white underline underline-offset-2 transition-colors p-1 rounded-md"
+              >
+                개인정보처리방침
+              </a>
+              <button
+                type="button"
+                onClick={() => setIsAdminAnalyticsOpen(true)}
+                className="inline-flex items-center gap-1 text-slate-400 hover:text-slate-200 transition-colors cursor-pointer p-1 rounded-md"
+                title="관리자 전용 활동 통계 리포트 이메일 받기"
+              >
+                <BarChart3 className="w-3 h-3 text-slate-400" />
+                <span>[관리자용 활동 통계 이메일 받기]</span>
+              </button>
+            </div>
           </div>
         </div>
       </footer>
