@@ -222,7 +222,7 @@ export function App() {
 
                 <p className="text-sm sm:text-base text-slate-300 leading-relaxed font-normal max-w-2xl">
                   딱딱한 사전식 정보 대신, 최고 연봉 전문직부터 지방 거점 고연봉, 과학·수학 미래 테크, 
-                  골목 자영업과 재택 프리랜서까지 <strong>100개 직업의 진짜 현실</strong>을 투명하게 알려드립니다.
+                  골목 자영업과 재택 프리랜서까지 <strong>110개 직업의 진짜 현실</strong>을 투명하게 알려드립니다.
                 </p>
 
                 {/* 이전에 완료한 검사 결과가 있는 경우 안내 카드 */}

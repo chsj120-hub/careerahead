@@ -74,7 +74,7 @@ export const Header: React.FC<HeaderProps> = ({
                 ? 'bg-indigo-600 text-white shadow-sm ring-1 ring-indigo-700'
                 : 'text-slate-700 hover:bg-slate-100'
             }`}
-            title="100개 직업 전체 도감 탐색"
+            title="110개 직업 전체 도감 탐색"
           >
             <Search className="w-3.5 h-3.5 sm:w-4 sm:h-4 shrink-0" aria-hidden="true" />
             <span className="whitespace-nowrap">직업 도감</span>

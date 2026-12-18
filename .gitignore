@@ -24,3 +24,9 @@ dist-ssr
 *.sw?
 *.patch
 *.bundle
+
+# Android / Play Store signing & packages (never commit!)
+*.zip
+*.keystore
+*.jks
+*.aab

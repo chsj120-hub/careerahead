@@ -1227,6 +1227,127 @@ export const WORKFORCE_DATABASE: Record<string, WorkforceInfo> = {
     gaugePercent: 97,
     difficultySummary: '항공우주공학 석·박사 및 로켓 추진체·인공위성 열역학 설계',
     kidComment: '달과 화성을 향해 불꽃을 뿜으며 솟아오르는 우주 로켓을 직접 만드는 꿈의 직업!'
+  },
+  // ================= 10. 2026 신규 추가 10종 =================
+  'uam-mobility-specialist': {
+    count: 1800,
+    countText: '약 1,800명',
+    ratio: 0.0063,
+    ratioText: '0.006%',
+    oneInText: '일하는 사람 1만 5천 명 중 1명 꼴',
+    tierBadge: '💎 상위 0.01% 도심 하늘길 개척자',
+    tierColor: 'purple',
+    gaugePercent: 95,
+    difficultySummary: '항공교통·드론·UAM 실증 분야의 극초기 희소 전문 인력',
+    kidComment: '미래 도시 하늘을 나는 에어택시의 길을 여는 1세대 개척자예요!'
+  },
+  'ev-autonomous-technician': {
+    count: 24000,
+    countText: '약 2만 4천 명',
+    ratio: 0.084,
+    ratioText: '0.08%',
+    oneInText: '일하는 사람 1,190명 중 1명 꼴',
+    tierBadge: '🥇 상위 0.08% 미래차 하이테크 정비',
+    tierColor: 'indigo',
+    gaugePercent: 86,
+    difficultySummary: '고전압 배터리와 자율주행 센서를 진단하는 차세대 정비 전문직',
+    kidComment: '기름차에서 전기차·자율주행차로 바뀌는 시대의 필수 자동차 박사예요!'
+  },
+  'digital-healthcare-dev': {
+    count: 14000,
+    countText: '약 1만 4천 명',
+    ratio: 0.049,
+    ratioText: '0.05%',
+    oneInText: '일하는 사람 2,030명 중 1명 꼴',
+    tierBadge: '🏆 상위 0.05% AI 의료기기 융합 인재',
+    tierColor: 'indigo',
+    gaugePercent: 91,
+    difficultySummary: '소프트웨어·AI와 의공학·임상 지식을 결합한 융합 개발직',
+    kidComment: '스마트워치와 앱으로 병을 미리 찾아내는 디지털 주치의를 만들어요!'
+  },
+  'ai-datacenter-engineer': {
+    count: 16000,
+    countText: '약 1만 6천 명',
+    ratio: 0.056,
+    ratioText: '0.06%',
+    oneInText: '일하는 사람 1,780명 중 1명 꼴',
+    tierBadge: '🏆 상위 0.06% AI 인프라 핵심 기술직',
+    tierColor: 'indigo',
+    gaugePercent: 90,
+    difficultySummary: '초고전압 전력·액체 냉각·무정전 서버 인프라를 다루는 핵심 공학직',
+    kidComment: '전 세계 AI가 24시간 똑똑하게 돌아가도록 심장을 지켜주는 엔지니어예요!'
+  },
+  'esg-carbon-consultant': {
+    count: 11000,
+    countText: '약 1만 1천 명',
+    ratio: 0.039,
+    ratioText: '0.04%',
+    oneInText: '일하는 사람 2,590명 중 1명 꼴',
+    tierBadge: '🏆 상위 0.04% 글로벌 기후·ESG 전략가',
+    tierColor: 'emerald',
+    gaugePercent: 89,
+    difficultySummary: '국제 환경 규제와 기업 지속가능경영 전략을 결합한 신흥 컨설팅직',
+    kidComment: '기업이 지구를 지키면서 성장하도록 방향을 잡아주는 친환경 전략가예요!'
+  },
+  'ai-agent-architect': {
+    count: 9000,
+    countText: '약 9,000명',
+    ratio: 0.032,
+    ratioText: '0.03%',
+    oneInText: '일하는 사람 3,160명 중 1명 꼴',
+    tierBadge: '💎 상위 0.03% 차세대 AI 에이전트 지휘관',
+    tierColor: 'purple',
+    gaugePercent: 94,
+    difficultySummary: 'LLM·API·자동화 워크플로를 결합해 자율 업무 AI를 설계하는 최첨단 직군',
+    kidComment: '여러 인공지능 비서에게 역할을 나눠주고 팀처럼 일하게 만드는 미래 지휘자예요!'
+  },
+  'registered-nurse': {
+    count: 270000,
+    countText: '약 27만 명',
+    ratio: 0.947,
+    ratioText: '0.95%',
+    oneInText: '일하는 사람 105명 중 1명 꼴',
+    tierBadge: '🥇 초고령화 최대 수혜 국가면허직',
+    tierColor: 'emerald',
+    gaugePercent: 87,
+    difficultySummary: '간호학과 4년 전공 및 국가고시 면허 취득 필수, 초고령화 수요 급증',
+    kidComment: '아픈 사람의 곁을 24시간 지키며 생명을 살리는 든든한 의료 전문가예요!'
+  },
+  'physical-occupational-therapist': {
+    count: 85000,
+    countText: '약 8만 5천 명',
+    ratio: 0.298,
+    ratioText: '0.30%',
+    oneInText: '일하는 사람 335명 중 1명 꼴',
+    tierBadge: '🥇 AI 대체 불가 재활 보건면허직',
+    tierColor: 'emerald',
+    gaugePercent: 84,
+    difficultySummary: '물리·작업치료학과 졸업 및 국가면허 취득, 고령화 시대 재활 수요 확대',
+    kidComment: '다치거나 몸이 불편한 분들이 다시 힘차게 움직이도록 도와주는 재활 히어로예요!'
+  },
+  'clinical-counseling-psychologist': {
+    count: 42000,
+    countText: '약 4만 2천 명',
+    ratio: 0.147,
+    ratioText: '0.15%',
+    oneInText: '일하는 사람 680명 중 1명 꼴',
+    tierBadge: '🏆 상위 0.15% 마음 건강 전문 상담가',
+    tierColor: 'blue',
+    gaugePercent: 88,
+    difficultySummary: '심리·상담학 전공 및 석사·임상 수련을 거쳐 자격을 취득하는 전문직',
+    kidComment: '지친 마음을 따뜻하게 들어주고 다시 일어설 힘을 주는 마음 의사예요!'
+  },
+  'content-show-producer': {
+    count: 32000,
+    countText: '약 3만 2천 명',
+    ratio: 0.112,
+    ratioText: '0.11%',
+    oneInText: '일하는 사람 890명 중 1명 꼴',
+    tierBadge: '🏆 상위 0.1% K-콘텐츠 크리에이티브 리더',
+    tierColor: 'amber',
+    gaugePercent: 91,
+    difficultySummary: '기획력·스토리텔링·제작 총괄 역량으로 치열한 경쟁을 뚫는 인기 직군',
+    kidComment: '전 세계 사람들이 열광하는 드라마·예능·콘서트를 총지휘하는 무대 뒤 주인공이에요!'
   }
 };
 

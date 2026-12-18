@@ -1242,10 +1242,10 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['people', 'welfare', 'public', 'work_life'],
     stats: { creativity: 70, logic: 72, communication: 98, grit: 91, tech: 50 },
     moneyTruth: {
-      entrySalary: 2800,
-      tenYearSalary: 4500,
-      peakBonus: '지자체 복지관 호봉제 적용, 안정적인 정년 보장',
-      risk: '업무 강도 대비 낮은 급여 체계와 감정 소진'
+      entrySalary: 3000,
+      tenYearSalary: 4800,
+      peakBonus: '2026년 복지관 호봉 인상 적용, 초고령화 시대 정년·고용 안정성 최상',
+      risk: '업무 강도 대비 급여 상승폭 제한과 감정 소진'
     },
     prepPeriod: { minAge: 22, yearsRequired: 3, stepBadge: '사회복지학 전공 3~4년 (3걸음)', licenseOrDegree: '사회복지사 1급/2급 자격증' },
     locationReality: { type: 'nationwide', typeName: '전국 모든 주민센터 및 복지관', desc: '전국 모든 동네 복지관, 아동보호기관 분포', capitalRatio: 48 },
@@ -1264,10 +1264,10 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['public', 'office', 'work_life'],
     stats: { creativity: 50, logic: 85, communication: 86, grit: 95, tech: 60 },
     moneyTruth: {
-      entrySalary: 3000,
-      tenYearSalary: 5200,
-      peakBonus: '정년 60세 확실한 보장, 공무원 연금 혜택',
-      risk: '초봉 실수령액이 낮고 악성 민원인의 폭언 스트레스'
+      entrySalary: 3150,
+      tenYearSalary: 5400,
+      peakBonus: '2026년 저연차 처우 개선 반영, 정년 60세 보장 및 공무원 연금 혜택',
+      risk: '민간 대기업 대비 낮은 초봉과 악성 민원인 응대 스트레스'
     },
     prepPeriod: { minAge: 21, yearsRequired: 2, stepBadge: '채용시험 준비 1~3년 (2걸음)', licenseOrDegree: '공무원 임용시험 합격' },
     locationReality: { type: 'nationwide', typeName: '전국 지자체 및 정부청사', desc: '세종정부청사, 시청, 구청, 주민센터 전국 배치', capitalRatio: 45 },
@@ -1857,23 +1857,23 @@ export const JOBS_DATABASE: Job[] = [
   },
   {
     id: 'ai-data-annotator',
-    title: 'AI 데이터 라벨러 & 프롬프트 튜너',
+    title: 'AI 데이터 품질관리사 & RLHF 평가자',
     category: 'freelancer',
     categoryName: '집에서 일하는 디지털 프리랜서',
     icon: '🏷️',
-    badge: '인공지능을 가르치는 디지털 가정교사',
-    summary: 'AI 모델이 똑똑해지도록 이미지 속 사물에 라벨을 달고 AI 답변의 사실 여부와 오류를 교정하는 데이터 전문가',
+    badge: '인공지능의 답변 품질을 검증하는 디지털 검수관',
+    summary: '단순 이미지 라벨링을 넘어 생성형 AI 답변의 사실 여부, 안전성, 전문성을 평가·교정(RLHF)하는 데이터 품질 전문가',
     tags: ['tech', 'ai', 'freelancer', 'remote'],
-    stats: { creativity: 75, logic: 90, communication: 70, grit: 95, tech: 90 },
+    stats: { creativity: 75, logic: 92, communication: 74, grit: 95, tech: 90 },
     moneyTruth: {
-      entrySalary: 2400,
-      tenYearSalary: 5500,
-      peakBonus: '전문 도메인(의학, 법률, 금융 데이터) 전문 튜너로 성장 시 건당 고단가',
-      risk: '수천 장의 이미지를 반복 검수하는 고된 눈 피로와 작업 난이도 대비 초반 저단가'
+      entrySalary: 2600,
+      tenYearSalary: 5800,
+      peakBonus: '의학·법률·코딩·금융 등 전문 도메인 AI 답변 평가자(RLHF)로 성장 시 고단가',
+      risk: '단순 라벨링은 AI 자동화로 단가·수요가 축소되어 전문 분야 검수 역량이 필수'
     },
     prepPeriod: { minAge: 18, yearsRequired: 0, stepBadge: '크라우드웍스 등 교육 이수 후 즉시 시작 (0.5걸음)', licenseOrDegree: 'AIDE 인공지능학습데이터전문가' },
     locationReality: { type: 'remote', typeName: '100% 노트북 재택근무', desc: '크라우드워커 플랫폼을 통해 집에서 원하는 시간에 근무', capitalRatio: 40 },
-    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: '인간 피드백 기반 강화학습(RLHF)의 핵심 주체로서 AI의 품질을 판정' },
+    aiTrafficLight: { status: 'cooperation', statusText: '🟡 AI와 협동 (고도화 필요)', reason: '단순 라벨링은 자동화되지만, 고난도 AI 환각 검증과 안전성 평가(RLHF)는 인간 전문가가 필수' },
     actionPlanForYouth: { studyTip: '꼼꼼한 관찰력과 사실 관계를 검증하는 비판적 사고', clubActivity: '컴퓨터 활용 동아리', freeTool: '크라우드웍스, 에이아이웍스 플랫폼 구경하기' },
     careerNetCode: 'CN-DAT-01'
   },
@@ -1936,9 +1936,9 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['food', 'people', 'service', 'youth'],
     stats: { creativity: 75, logic: 60, communication: 89, grit: 78, tech: 52 },
     moneyTruth: {
-      entrySalary: 2300,
-      tenYearSalary: 3200,
-      peakBonus: '최저시급 기준(2025년 시급 10,030원) + 주휴수당, 매니저 승급 시 추가 수당',
+      entrySalary: 2600,
+      tenYearSalary: 3500,
+      peakBonus: '2026년 최저시급 10,320원(주 40시간 풀타임 환산 연 약 2,588만 원) + 주휴수당, 매니저 승급 시 추가 수당',
       risk: '피크타임 쉴 새 없는 음료 제조 러시와 진상 고객 응대, 손목 통증'
     },
     prepPeriod: { minAge: 18, yearsRequired: 0, stepBadge: '보건증 발급 후 1~2일 교육 (0.5걸음)', licenseOrDegree: '보건증' },
@@ -1958,9 +1958,9 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['service', 'retail', 'youth'],
     stats: { creativity: 40, logic: 70, communication: 80, grit: 82, tech: 62 },
     moneyTruth: {
-      entrySalary: 2200,
-      tenYearSalary: 2800,
-      peakBonus: '야간 근무 시 1.5배 야간수당 지급',
+      entrySalary: 2590,
+      tenYearSalary: 3100,
+      peakBonus: '2026년 최저시급 10,320원 기준 + 야간 근무 시 1.5배 야간수당 지급',
       risk: '야간 취객 상대의 위험 및 결제 시 시재(돈)가 비었을 때 자비 변상 위험'
     },
     prepPeriod: { minAge: 18, yearsRequired: 0, stepBadge: 'POS기 조작 교육 반나절 (0.5걸음)', licenseOrDegree: '주민등록등본' },
@@ -1980,9 +1980,9 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['food', 'service', 'teamwork', 'youth'],
     stats: { creativity: 45, logic: 65, communication: 85, grit: 92, tech: 58 },
     moneyTruth: {
-      entrySalary: 2300,
-      tenYearSalary: 3500,
-      peakBonus: '주휴수당, 4대보험, 야간·연장 수당 칼같이 보장되며 매니저 진급 기회',
+      entrySalary: 2600,
+      tenYearSalary: 3700,
+      peakBonus: '2026년 최저시급 10,320원 + 주휴수당·4대보험·야간수당 보장 및 매니저 진급 기회',
       risk: '뜨거운 그릴과 튀김기 앞 화상 주의 및 점심 피크타임 쉴 새 없는 주문 러시'
     },
     prepPeriod: { minAge: 16, yearsRequired: 0, stepBadge: '보건증 발급 + 청소년 근로동의서 (0.5걸음)', licenseOrDegree: '보건증 (청소년은 부모님 동의서)' },
@@ -2002,9 +2002,9 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['physical', 'logistics', 'grit', 'youth'],
     stats: { creativity: 30, logic: 62, communication: 55, grit: 99, tech: 68 },
     moneyTruth: {
-      entrySalary: 2500,
-      tenYearSalary: 3400,
-      peakBonus: '일당 당일 지급(익일 입금), 야간 심야조 지원 시 일당 13~15만 원선',
+      entrySalary: 2700,
+      tenYearSalary: 3600,
+      peakBonus: '2026년 최저시급 10,320원 상회 일당 당일·익일 지급, 심야조 지원 시 일당 14~16만 원선',
       risk: '하루 2~3만 보를 걷는 극심한 다리 피로와 무거운 박스 운반에 따른 허리 부상 주의'
     },
     prepPeriod: { minAge: 19, yearsRequired: 0, stepBadge: '안전보건교육 1시간 이수 후 즉시 투입 (0.2걸음)', licenseOrDegree: '신분증 및 안전화 착용' },
@@ -2024,9 +2024,9 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['education', 'people', 'math', 'youth'],
     stats: { creativity: 70, logic: 95, communication: 90, grit: 82, tech: 65 },
     moneyTruth: {
-      entrySalary: 2500,
-      tenYearSalary: 3800,
-      peakBonus: '일반 알바보다 높은 시급(시급 1.3~2만 원선), 냉난방 쾌적한 환경',
+      entrySalary: 2700,
+      tenYearSalary: 4000,
+      peakBonus: '2026년 최저시급보다 높은 시급(시급 1.4~2.2만 원선), 냉난방 쾌적한 환경',
       risk: '시험 기간 채점량 폭증 및 킬러 문항에 대해 막힘없이 설명해야 하는 지적 부담'
     },
     prepPeriod: { minAge: 19, yearsRequired: 1, stepBadge: '대학생 신분 및 해당 과목 우수 성적 (1걸음)', licenseOrDegree: '수능 성적표 또는 대학 재학증명서' },
@@ -2046,9 +2046,9 @@ export const JOBS_DATABASE: Job[] = [
     tags: ['service', 'media', 'people', 'youth'],
     stats: { creativity: 60, logic: 62, communication: 95, grit: 80, tech: 55 },
     moneyTruth: {
-      entrySalary: 2200,
-      tenYearSalary: 3000,
-      peakBonus: '매달 무료 영화 관람 티켓 및 매점 할인 혜택, 또래 알바생들과의 친목',
+      entrySalary: 2590,
+      tenYearSalary: 3300,
+      peakBonus: '2026년 최저시급 10,320원 기준 + 매달 무료 영화 관람 티켓 및 매점 할인 혜택',
       risk: '주말 및 명절 연휴 무조건 근무 및 팝콘 기름 청소의 번거로움'
     },
     prepPeriod: { minAge: 19, yearsRequired: 0, stepBadge: '면접 통과 및 CS 교육 3일 (0.5걸음)', licenseOrDegree: '보건증' },
@@ -2085,12 +2085,12 @@ export const JOBS_DATABASE: Job[] = [
   },
   {
     id: 'ai-prompt-engineer',
-    title: 'AI 프롬프트 디자이너 (생성형 AI 전문가)',
+    title: 'AI 프롬프트·워크플로 디자이너 (생성형 AI 전문가)',
     category: 'future',
     categoryName: '미래에 뜨는 융합 직업',
     icon: '✨',
-    badge: 'AI와 인간을 잇는 언어 마법사',
-    summary: 'LLM 인공지능이 최고의 답변과 창의적 결과물을 내놓을 수 있도록 질문(프롬프트)을 정교하게 설계하는 사람',
+    badge: 'AI와 인간을 잇는 워크플로 마법사',
+    summary: '단순 질문 입력을 넘어 생성형 AI가 일관된 고품질 결과물을 내놓도록 업무 흐름과 멀티모달 파이프라인을 설계하는 전문가',
     tags: ['ai', 'tech', 'writing', 'future'],
     stats: { creativity: 99, logic: 94, communication: 90, grit: 85, tech: 94 },
     moneyTruth: {
@@ -2236,19 +2236,243 @@ export const JOBS_DATABASE: Job[] = [
     aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: '극초음속 비행 궤적과 연소실 내 유체역학을 슈퍼컴퓨터 AI 시뮬레이션으로 계산' },
     actionPlanForYouth: { studyTip: '물리 뉴턴의 운동법칙, 중력장과 삼각함수, 천문학 독서', clubActivity: '천문관측 동아리, 물로켓 발사반', freeTool: 'Kerbal Space Program(KSP) 궤도 역학 시뮬레이션' },
     careerNetCode: 'CN-FUT-08'
+  },
+
+  // =========================================================================
+  // 🆕 10. 2026 워크피디아·커리어넷 최신 반영 신규 10개 직업 (총 110개 완성)
+  // =========================================================================
+  {
+    id: 'uam-mobility-specialist',
+    title: '도심항공교통(UAM) 전문가 / 관제사',
+    category: 'future',
+    categoryName: '미래에 뜨는 융합 직업',
+    icon: '🛸',
+    badge: '하늘길 에어택시 관제 개척자',
+    summary: '도심 빌딩 옥상(버티포트)을 오가는 전기 수직이착륙기(eVTOL)의 항로를 설계하고 안전하게 관제·운용하는 신산업 전문가',
+    tags: ['aviation', 'tech', 'future', 'high_growth'],
+    stats: { creativity: 80, logic: 96, communication: 88, grit: 92, tech: 98 },
+    moneyTruth: {
+      entrySalary: 4600,
+      tenYearSalary: 10500,
+      peakBonus: '도심 에어택시 상용화 초기 희소 인력으로 항공·모빌리티 대기업 고연봉 영입',
+      risk: '도심 저고도 기상 변화와 안전 사고에 대한 극도의 책임감 및 야간·교대 관제'
+    },
+    prepPeriod: { minAge: 24, yearsRequired: 4, stepBadge: '항공교통/항공우주공학 전공 + 관제·운항 자격 (4걸음)', licenseOrDegree: '항공교통관제사 또는 초경량비행장치 1종' },
+    locationReality: { type: 'capital', typeName: '수도권 버티포트 및 김포·인천·제주 실증단지', desc: '수도권 도심 항공 회랑과 제주·남해안 관광 실증 거점 중심', capitalRatio: 70 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: 'AI 3차원 공역 충돌 회피 알고리즘과 협업해 수십 대의 에어택시를 안전하게 지휘' },
+    actionPlanForYouth: { studyTip: '기상학·항공역학 기초와 영어(국제 항공 교신 필수)', clubActivity: '드론·항공 모빌리티 탐구반', freeTool: 'Flightradar24 실시간 항공 항로 관찰' },
+    careerNetCode: 'CN-FUT-09'
+  },
+  {
+    id: 'ev-autonomous-technician',
+    title: '전기차·자율주행 정비 테크니션',
+    category: 'future',
+    categoryName: '미래에 뜨는 융합 직업',
+    icon: '🔋',
+    badge: '미래 자동차 두뇌·배터리 주치의',
+    summary: '고전압 배터리 팩, 전기 모터, 라이다·레이더 자율주행 센서를 진단하고 소프트웨어를 교정하는 차세대 모빌리티 기술자',
+    tags: ['tech', 'engineering', 'future', 'physical'],
+    stats: { creativity: 72, logic: 92, communication: 78, grit: 93, tech: 96 },
+    moneyTruth: {
+      entrySalary: 3800,
+      tenYearSalary: 8600,
+      peakBonus: '고전압·자율주행 진단 마스터 자격 보유 시 수입차·글로벌 EV 서비스센터 최고 대우',
+      risk: '800V 고전압 감전·배터리 열폭주 안전 수칙 철저 준수 필수'
+    },
+    prepPeriod: { minAge: 20, yearsRequired: 2, stepBadge: '미래자동차과/전기전자 전공 + EV 정비 자격 (2걸음)', licenseOrDegree: '자동차정비산업기사, 친환경자동차 정비 교육' },
+    locationReality: { type: 'nationwide', typeName: '전국 하이테크 서비스센터 및 모빌리티 허브', desc: '전국 광역시·거점 도시 전기차 전용 서비스센터 상시 수요', capitalRatio: 48 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: 'AI 차량 원격 진단 로그를 판독하고 실제 센서 교정과 배터리 정밀 정비는 전문가가 수행' },
+    actionPlanForYouth: { studyTip: '전기 회로(전압·전류·저항) 기초와 센서 작동 원리', clubActivity: '자동차·로봇 메이커 동아리', freeTool: '아두이노 자율주행 RC카 센서 실습' },
+    careerNetCode: 'CN-FUT-10'
+  },
+  {
+    id: 'digital-healthcare-dev',
+    title: '디지털 헬스케어 기기·앱 개발자',
+    category: 'future',
+    categoryName: '미래에 뜨는 융합 직업',
+    icon: '⌚',
+    badge: '스마트워치로 생명을 지키는 융합 개발자',
+    summary: '스마트워치·생체 센서와 AI를 결합해 심박·혈당·수면을 분석하고 질병을 조기 예측하는 디지털 치료기기(DTx) 개발자',
+    tags: ['tech', 'medical', 'ai', 'future'],
+    stats: { creativity: 88, logic: 96, communication: 84, grit: 90, tech: 97 },
+    moneyTruth: {
+      entrySalary: 4600,
+      tenYearSalary: 10500,
+      peakBonus: '초고령화 + 글로벌 의료기기 시장 폭발로 스톡옵션 및 해외 진출 기회 풍부',
+      risk: '식약처(MFDS)·FDA 의료기기 인허가 임상 검증의 까다로운 절차와 긴 개발 기간'
+    },
+    prepPeriod: { minAge: 24, yearsRequired: 4, stepBadge: '의공학/컴퓨터공학 전공 + 바이오 프로젝트 (4걸음)', licenseOrDegree: '의공기사, 소프트웨어 개발 포트폴리오' },
+    locationReality: { type: 'capital', typeName: '판교·강남 헬스케어 스타트업 및 원주·오송 의료클러스터', desc: '수도권 디지털 헬스 기업 및 대형 병원 산학협력단 중심', capitalRatio: 75 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: '생체 신호 AI 분석 모델과 초고령화 돌봄 수요가 맞물려 10년 뒤 초유망 직군' },
+    actionPlanForYouth: { studyTip: '생명과학(인체 생리) + 파이썬 데이터 분석 기초', clubActivity: '의공학·헬스케어 앱 제작 동아리', freeTool: '스마트폰 건강 앱 데이터 시각화 탐구' },
+    careerNetCode: 'CN-FUT-11'
+  },
+  {
+    id: 'ai-datacenter-engineer',
+    title: 'AI 데이터센터·전력 인프라 엔지니어',
+    category: 'future',
+    categoryName: '미래에 뜨는 융합 직업',
+    icon: '🖥️',
+    badge: '초거대 AI의 심장을 식히고 전력을 지키는 수호자',
+    summary: '수만 장의 AI GPU 서버가 24시간 멈추지 않도록 초고전압 전력 공급, 액체 냉각(수랭), 무정전 설비를 설계·운영하는 핵심 엔지니어',
+    tags: ['tech', 'energy', 'engineering', 'future'],
+    stats: { creativity: 74, logic: 96, communication: 80, grit: 95, tech: 97 },
+    moneyTruth: {
+      entrySalary: 5000,
+      tenYearSalary: 11500,
+      peakBonus: '글로벌 빅테크·클라우드 AI 데이터센터 증설 경쟁으로 전력·냉각 인재 몸값 급등',
+      risk: '단 1초의 정전도 허용되지 않는 극도의 안정성 압박과 장애 시 긴급 대응'
+    },
+    prepPeriod: { minAge: 24, yearsRequired: 4, stepBadge: '전기공학/기계설비/컴퓨터공학 대졸 + 전기기사 (4걸음)', licenseOrDegree: '전기기사, 공조냉동기계기사, 네트워크 자격' },
+    locationReality: { type: 'nationwide', typeName: '수도권 외곽 및 강원·경북·전남 친환경 데이터센터 단지', desc: '전력과 냉각수가 풍부한 전국 데이터센터 클러스터로 확산 중', capitalRatio: 55 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: 'AI가 커질수록 GPU 서버와 전력·냉각 인프라 수요가 기하급수적으로 함께 증가' },
+    actionPlanForYouth: { studyTip: '물리 전기·열역학 기초와 컴퓨터 하드웨어 구조 이해', clubActivity: '전기전자 공작반, 서버 구축 동아리', freeTool: '라즈베리파이 미니 홈서버 만들기 체험' },
+    careerNetCode: 'CN-FUT-12'
+  },
+  {
+    id: 'esg-carbon-consultant',
+    title: '탄소중립·ESG 컨설턴트',
+    category: 'future',
+    categoryName: '미래에 뜨는 융합 직업',
+    icon: '🌍',
+    badge: '기업의 친환경 미래를 설계하는 지구 전략가',
+    summary: '기업의 탄소 배출량을 정밀 측정하고 재생에너지 전환(RE100)과 국제 환경 규제 대응 전략을 수립하는 지속가능경영 전문가',
+    tags: ['nature', 'business', 'office', 'future'],
+    stats: { creativity: 84, logic: 93, communication: 94, grit: 88, tech: 82 },
+    moneyTruth: {
+      entrySalary: 4300,
+      tenYearSalary: 9800,
+      peakBonus: '유럽 탄소국경조정제도(CBAM) 등 글로벌 규제 강화로 대기업·컨설팅펌 핵심 수요',
+      risk: '해마다 바뀌는 국제 환경 공시 기준과 방대한 공급망 배출량 데이터 검증 업무'
+    },
+    prepPeriod: { minAge: 24, yearsRequired: 4, stepBadge: '환경공학/경영학 복수전공 + ESG 공시 이해 (4걸음)', licenseOrDegree: '온실가스관리기사, 환경기사, ESG 관련 자격' },
+    locationReality: { type: 'capital', typeName: '서울 여의도·광화문 대기업 본사 및 글로벌 컨설팅펌', desc: '주요 상장사 ESG 전담팀 및 회계·컨설팅 법인 중심', capitalRatio: 82 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: 'AI로 방대한 탄소 배출 데이터를 집계하고, 인간 전문가는 기업 전략과 이해관계자를 설득' },
+    actionPlanForYouth: { studyTip: '지구과학(기후변화) + 경제·사회 뉴스 속 친환경 기업 사례 분석', clubActivity: '기후행동 환경 동아리, 모의 UN', freeTool: '환경부 탄소발자국 계산기 체험' },
+    careerNetCode: 'CN-FUT-13'
+  },
+  {
+    id: 'ai-agent-architect',
+    title: 'AI 에이전트·업무 자동화 설계자',
+    category: 'future',
+    categoryName: '미래에 뜨는 융합 직업',
+    icon: '🧠',
+    badge: '스스로 일하는 AI 팀을 지휘하는 설계자',
+    summary: '단순 챗봇을 넘어 스스로 자료를 찾고 문서를 작성·검증하는 멀티 AI 에이전트 시스템을 기업 업무에 맞게 구축하는 차세대 아키텍트',
+    tags: ['ai', 'tech', 'future', 'high_growth'],
+    stats: { creativity: 94, logic: 98, communication: 88, grit: 90, tech: 99 },
+    moneyTruth: {
+      entrySalary: 5000,
+      tenYearSalary: 12500,
+      peakBonus: '기업 생산성을 수배 끌어올리는 핵심 인재로 빅테크·스타트업 최우선 영입',
+      risk: 'AI 기술이 몇 달 단위로 급변해 평생 학습이 필수이며 에이전트 오작동·보안 통제 책임'
+    },
+    prepPeriod: { minAge: 22, yearsRequired: 3, stepBadge: '파이썬·API 연동 + AI 자동화 포트폴리오 (3걸음)', licenseOrDegree: 'AI 에이전트 구축 프로젝트 포트폴리오' },
+    locationReality: { type: 'remote', typeName: '수도권 IT 허브 및 글로벌 원격 협업', desc: '판교·강남 AI 기업 및 전 세계 원격 프로젝트 참여 가능', capitalRatio: 72 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍', reason: 'AI 시대의 대체 대상이 아니라 AI 에이전트를 직접 만들고 통제하는 최상위 지휘관' },
+    actionPlanForYouth: { studyTip: '문제 해결을 단계별 순서도(알고리즘)로 쪼개는 논리력과 파이썬 기초', clubActivity: 'AI·소프트웨어 개발 동아리', freeTool: 'Make·n8n 무료 자동화 툴, Gemini API 체험' },
+    careerNetCode: 'CN-FUT-14'
+  },
+  {
+    id: 'registered-nurse',
+    title: '간호사 (임상·전문간호사)',
+    category: 'high_prestige',
+    categoryName: '고선망 & 전문직',
+    icon: '🩺',
+    badge: '생명의 최전선을 지키는 의료 수호천사',
+    summary: '병원·응급실·중환자실에서 환자의 상태를 24시간 살피고 투약·처치·심리적 돌봄을 수행하는 국가 면허 보건의료 전문직',
+    tags: ['medical', 'people', 'public', 'high_growth'],
+    stats: { creativity: 72, logic: 90, communication: 96, grit: 98, tech: 80 },
+    moneyTruth: {
+      entrySalary: 4400,
+      tenYearSalary: 7200,
+      peakBonus: '상급종합병원 높은 초봉, 전문간호사(마취·종양 등) 및 미국(NCLEX) 해외 취업 시 억대 연봉',
+      risk: '3교대(데이·이브닝·나이트) 근무에 따른 수면 불규칙과 응급 상황의 높은 긴장감'
+    },
+    prepPeriod: { minAge: 23, yearsRequired: 4, stepBadge: '간호학과 4년 졸업 + 국가고시 합격 (4걸음)', licenseOrDegree: '간호사 국가면허' },
+    locationReality: { type: 'nationwide', typeName: '전국 종합병원·보건소·학교(보건교사)', desc: '전국 모든 도시와 지역 거점 병원에서 100% 가까운 취업률', capitalRatio: 48 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 초유망·안전 (초고령화 최대 수혜)', reason: '한국고용정보원 전망 기준 초고령화로 향후 10년간 일자리가 가장 크게 늘어나는 핵심 직군' },
+    actionPlanForYouth: { studyTip: '생명과학(인체 해부·생리), 화학과 공감 소통 능력', clubActivity: '보건·응급처치 동아리, RCY 봉사단', freeTool: '대한적십자사 심폐소생술(CPR) 교육 체험' },
+    careerNetCode: 'CN-MED-04'
+  },
+  {
+    id: 'physical-occupational-therapist',
+    title: '물리치료사 / 작업치료사',
+    category: 'office',
+    categoryName: '평범하지만 든든한 회사원',
+    icon: '🦵',
+    badge: '몸의 움직임과 일상을 되찾아주는 재활 전문가',
+    summary: '부상·수술 환자나 어르신, 발달 지연 아동이 다시 걷고 일상생활을 스스로 해낼 수 있도록 도수·운동·재활 치료를 돕는 보건 면허직',
+    tags: ['medical', 'people', 'physical', 'work_life'],
+    stats: { creativity: 78, logic: 86, communication: 95, grit: 92, tech: 74 },
+    moneyTruth: {
+      entrySalary: 3400,
+      tenYearSalary: 6200,
+      peakBonus: '도수치료·스포츠 재활 전문 인센티브, 재활운동센터 창업 시 연 1억 이상 가능',
+      risk: '환자를 부축하고 직접 손으로 치료하는 육체적 피로와 손목·허리 관리 필요'
+    },
+    prepPeriod: { minAge: 22, yearsRequired: 3, stepBadge: '물리·작업치료학과 3~4년 + 국가면허 (3.5걸음)', licenseOrDegree: '물리치료사 또는 작업치료사 국가면허' },
+    locationReality: { type: 'nationwide', typeName: '전국 재활병원·정형외과·복지관', desc: '초고령화로 지방과 수도권 모두 재활 수요가 꾸준히 증가', capitalRatio: 50 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 초유망·안전 (인간 손길 필수)', reason: '재활 로봇을 보조 도구로 쓰지만 환자의 근육 반응과 통증을 섬세하게 다루는 건 인간 전문가' },
+    actionPlanForYouth: { studyTip: '생명과학(근육·뼈 구조)과 체육·운동 역학에 대한 관심', clubActivity: '스포츠 의학·건강 탐구 동아리', freeTool: '3D 인체 해부학 앱(Visible Body 등) 구경' },
+    careerNetCode: 'CN-MED-05'
+  },
+  {
+    id: 'clinical-counseling-psychologist',
+    title: '임상심리사 / 청소년·정신건강 상담사',
+    category: 'office',
+    categoryName: '평범하지만 든든한 회사원',
+    icon: '💬',
+    badge: '마음의 상처를 어루만지는 공감 전문가',
+    summary: '스트레스·우울·불안·진로 고민으로 힘든 청소년과 성인의 마음을 과학적 심리검사와 상담으로 회복시키는 정신건강 전문가',
+    tags: ['people', 'welfare', 'education', 'work_life'],
+    stats: { creativity: 82, logic: 88, communication: 99, grit: 90, tech: 62 },
+    moneyTruth: {
+      entrySalary: 3300,
+      tenYearSalary: 6800,
+      peakBonus: '1급 전문가 자격 취득 후 개인 심리상담센터 개원·기업 EAP 강연 시 고소득',
+      risk: '타인의 아픔을 깊이 경청하는 데 따른 감정 소진(번아웃)과 석사 수련 기간 필요'
+    },
+    prepPeriod: { minAge: 25, yearsRequired: 5, stepBadge: '심리학/상담학 전공·석사 + 수련 (5걸음)', licenseOrDegree: '임상심리사 1·2급, 청소년상담사, 전문상담교사' },
+    locationReality: { type: 'nationwide', typeName: '전국 병원·Wee센터·청소년상담복지센터', desc: '학교·지자체 정신건강센터 및 민간 상담소 전국 분포', capitalRatio: 54 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 초유망·안전 (공감 독점)', reason: 'AI가 1차 감정 기록을 도울 수 있어도, 사람의 눈을 맞추고 진심으로 치유하는 관계는 인간 고유 영역' },
+    actionPlanForYouth: { studyTip: '국어·사회 과목의 인간 이해, 독서와 경청·공감 대화 연습', clubActivity: '또래 상담반(솔리언), 심리학 탐구 동아리', freeTool: '청소년사이버상담센터(1388) 콘텐츠 살펴보기' },
+    careerNetCode: 'CN-WEL-02'
+  },
+  {
+    id: 'content-show-producer',
+    title: '방송·공연 콘텐츠 프로듀서 (PD / 전시기획자)',
+    category: 'popular',
+    categoryName: '학생 인기 희망직',
+    icon: '🎬',
+    badge: '세상을 열광시키는 K-콘텐츠 총감독',
+    summary: 'OTT 드라마·예능, K-POP 콘서트, 몰입형 미디어 전시의 기획부터 예산·캐스팅·연출까지 프로젝트 전체를 지휘하는 크리에이티브 리더',
+    tags: ['media', 'art', 'creative', 'people'],
+    stats: { creativity: 97, logic: 86, communication: 96, grit: 94, tech: 84 },
+    moneyTruth: {
+      entrySalary: 3800,
+      tenYearSalary: 9200,
+      peakBonus: '글로벌 OTT·공연 흥행작 연출 시 인센티브와 억대 계약금',
+      risk: '촬영·공연 시즌 밤샘 스케줄과 흥행 성적에 따른 높은 압박감'
+    },
+    prepPeriod: { minAge: 23, yearsRequired: 4, stepBadge: '미디어·공연예술 전공 + 단편 연출 포트폴리오 (4걸음)', licenseOrDegree: '영상·공연 기획 포트폴리오' },
+    locationReality: { type: 'capital', typeName: '서울 상암·여의도·성수동 콘텐츠 허브', desc: '방송국·OTT 제작사·대형 공연기획사가 수도권에 집중', capitalRatio: 85 },
+    aiTrafficLight: { status: 'partner', statusText: '🟢 AI와 짝꿍 (K-콘텐츠 성장)', reason: 'AI로 스토리보드·VFX 시안을 빠르게 만들고, 사람의 마음을 움직이는 서사와 기획은 PD가 결정' },
+    actionPlanForYouth: { studyTip: '영화·공연·전시를 보고 "왜 재미있었는지" 기획 의도 메모하기', clubActivity: '학교 방송반, 축제 기획단, 단편영화 제작반', freeTool: '캡컷(CapCut), 노션 기획서 템플릿으로 3분 영상 기획' },
+    careerNetCode: 'CN-POP-11'
   }
 ];
 
 // 카테고리 정보 (접하기 쉬운 순서: 알바 -> 자영업 -> 회사원 -> 인기직 -> 프리랜서 -> 전문직 -> 지방고연봉 -> 과학수학 -> 미래융합)
 export const CATEGORIES_INFO = [
-  { id: 'all', name: '전체 도감 (100개)', icon: '🌟', count: 100, color: 'bg-indigo-600' },
+  { id: 'all', name: '전체 도감 (110개)', icon: '🌟', count: 110, color: 'bg-indigo-600' },
   { id: 'part_time', name: '청소년·대학생 알바', icon: '⏱️', count: 6, color: 'bg-pink-500' },
   { id: 'local_biz', name: '우리 동네 생활 자영업', icon: '🏪', count: 18, color: 'bg-orange-500' },
-  { id: 'office', name: '평범하지만 든든한 회사원', icon: '🏢', count: 10, color: 'bg-emerald-600' },
-  { id: 'popular', name: '학생 인기 희망직', icon: '🏆', count: 10, color: 'bg-amber-500' },
+  { id: 'office', name: '평범하지만 든든한 회사원', icon: '🏢', count: 12, color: 'bg-emerald-600' },
+  { id: 'popular', name: '학생 인기 희망직', icon: '🏆', count: 11, color: 'bg-amber-500' },
   { id: 'freelancer', name: '집에서 일하는 프리랜서', icon: '🏠', count: 10, color: 'bg-cyan-600' },
-  { id: 'high_prestige', name: '고선망 & 전문직', icon: '💎', count: 18, color: 'bg-blue-600' },
+  { id: 'high_prestige', name: '고선망 & 전문직', icon: '💎', count: 19, color: 'bg-blue-600' },
   { id: 'local_industry', name: '지방 거점 고연봉 특화', icon: '🏭', count: 10, color: 'bg-teal-600' },
   { id: 'science_math', name: '과학·수학 유망 테크', icon: '🔬', count: 10, color: 'bg-violet-600' },
-  { id: 'future', name: '미래에 뜨는 융합 직업', icon: '🚀', count: 8, color: 'bg-purple-600' },
+  { id: 'future', name: '미래에 뜨는 융합 직업', icon: '🚀', count: 14, color: 'bg-purple-600' },
 ];

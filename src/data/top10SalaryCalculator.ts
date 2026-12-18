@@ -150,8 +150,33 @@ const SPECIFIC_TOP_10_MAP: Record<string, { salary: number; howToReach: string; 
   },
   'ai-prompt-engineer': {
     salary: 20000,
-    howToReach: '글로벌 엔터프라이즈 AI 시스템 최적화 수석 아키텍트, 복합 멀티모달 프롬프트 파이프라인 독점 설계',
+    howToReach: '글로벌 엔터프라이즈 AI 시스템 최적화 수석 아키텍트, 복합 멀티모달 워크플로 파이프라인 독점 설계',
     encouragement: '새롭게 탄생한 미래 직업인 만큼, AI를 다루는 압도적 통찰력을 갖추면 전 세계가 먼저 고액 연봉으로 영입하려 합니다.'
+  },
+  'ai-agent-architect': {
+    salary: 24000,
+    howToReach: '글로벌 AI 에이전트 플랫폼 핵심 아키텍트 또는 기업 전사 자동화 CTO·컨설팅 창업 시 달성',
+    encouragement: 'AI를 단순 검색 도구가 아니라 일하는 팀으로 설계할 줄 아는 인재는 미래 IT 시장의 최고 스타가 됩니다.'
+  },
+  'ai-datacenter-engineer': {
+    salary: 19000,
+    howToReach: '글로벌 클라우드(AWS·구글·국내 빅테크) 하이퍼스케일 AI 데이터센터 전력·액체냉각 총괄 디렉터',
+    encouragement: '화려한 AI 뒤에서 거대한 서버와 전력을 안정적으로 지키는 엔지니어는 대체 불가능한 고연봉 핵심 인재입니다.'
+  },
+  'uam-mobility-specialist': {
+    salary: 18500,
+    howToReach: '도심항공교통(UAM) 국가 실증 총괄 책임자 및 글로벌 에어택시 운항·관제 수석 디렉터',
+    encouragement: '도로가 막힐 때 하늘길을 여는 새로운 교통 혁명의 1세대 전문가가 되면 독보적인 희소 가치를 인정받습니다.'
+  },
+  'registered-nurse': {
+    salary: 12000,
+    howToReach: '상급종합병원 수간호사·간호본부장, 전문간호사(마취·중환자), 또는 미국·호주 해외 간호사(RN) 진출 시 달성',
+    encouragement: '초고령화 사회에서 간호사의 전문성과 가치는 전 세계 어디서나 가장 높게 인정받는 평생 면허입니다.'
+  },
+  'content-show-producer': {
+    salary: 25000,
+    howToReach: '글로벌 OTT 메가히트 드라마·예능 메인 PD, 대형 K-POP 월드투어 총괄 디렉터 및 제작사 대표 도약 시 달성',
+    encouragement: '한 사람의 기발한 기획이 전 세계 수억 명을 웃고 울릴 때, 창작의 보람과 엄청난 경제적 보상이 함께 찾아옵니다.'
   }
 };
 
